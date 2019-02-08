@@ -5,4 +5,5 @@ Welcome to the STFService.apk wiki!
 
 * where the code should be added?
    
- -/Users/huangye/work/STFService.apk/app/src/main/java/jp/co/cyberagent/stf/query/GetBluetoothStatusResponder.java 
+ -  https://github.com/Malinskiy/STFService.apk/tree/5712bb63140a21d74357c5004df392cecca417db/app/src/main/java/jp/co/cyberagent/stf/query
+ - add a new class GetRootStatusResponder.java 
