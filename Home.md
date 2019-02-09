@@ -11,7 +11,7 @@ Welcome to the STFService.apk wiki!
    - service will be called by STF backend code: https://github.com/thinkhy/stf/blob/master/lib/units/device/plugins/service.js  
  
 * the process of Rebooting device
-   1. access Restful API via `curl -X GET http://39.104.159.114:18000/action/{deviceSerial}` 
+   1. access Restful API **periodically** via `curl -X GET http://39.104.159.114:18000/action/{deviceSerial}` 
    2. parse the response(JSON) and get the action name and action ID
    3. if action name == "rebootDevice" then 
    ```
